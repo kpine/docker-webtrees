@@ -20,7 +20,7 @@
         hash = "sha256-9ySnsy/5fC7TmJlqFTknku7GiOHp5Y3qTnMDW7VqDc8=";
       };
 
-      php = pkgs.php85.buildEnv {
+      php = pkgs.php86.buildEnv {
         extensions =
           { enabled, all }:
           enabled
