@@ -14,7 +14,7 @@ The image is tagged `ghcr.io/kpine/caddy-webtrees:<version>`.
 ## Push to the GitHub Container Registry
 
 ```shell
-docker push ghcr.io/kpine/caddy-webtrees:2.2.6
+docker push ghcr.io/kpine/caddy-webtrees:2.2.8
 ```
 
 ## Build a different version of webtrees
