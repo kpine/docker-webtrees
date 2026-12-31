@@ -9,7 +9,7 @@
       system = "x86_64-linux";
       pkgs = nixpkgs.legacyPackages.${system};
 
-      version = "2.2.8";
+      version = "2.2.9";
 
       # UID/GID the container runs as; www-data in the previous Alpine-based image
       uid = "82";
@@ -59,7 +59,7 @@
 
         src = pkgs.fetchzip {
           url = "https://github.com/fisharebest/webtrees/releases/download/${version}/webtrees-${version}.zip";
-          hash = "sha256-uNzMryYmHz9dVJ9rSRW6QmGeMI70utU5RsnQcR0gceQ=";
+          hash = "sha256-vN28tl7pS5E78e4nwIn5ycZg5EdQw9OcE1Q6VhSVvmw=";
         };
 
         installPhase = ''
